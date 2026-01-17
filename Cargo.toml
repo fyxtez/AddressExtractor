@@ -2,10 +2,10 @@
 name = "blockchains_address_extractor"
 version = "1.0.0"
 edition = "2024"
-authors = ["mail@diloytte.com"]
+authors = ["fyxtez@gmail.com"]
 license = "MIT"
-repository = "https://github.com/diloytte/AddrXtractor"
-homepage = "https://github.com/diloytte/AddrXtractor"
+repository = "https://github.com/fyxtez/AddressExtractor"
+homepage = "https://github.com/fyxtez/AddressExtractor"
 readme = "README.md"
 description = "Library for extracting blockchain addresses from text."
 keywords = ["crypto", "address", "extract", "token", "blockchain"]
